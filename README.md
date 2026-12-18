@@ -75,7 +75,7 @@ flowchart TD
 
 <sub>02 / DISTRIBUTED SYSTEMS · COLLABORATIVE SOFTWARE</sub>
 
-### [Synora Docs](https://github.com/tannmmyy/google-docs-crdt)
+### [Google-docs-crdt](https://github.com/tannmmyy/google-docs-crdt)
 
 A real-time collaborative document editor built around Yjs conflict-free replicated data types (CRDTs). The central engineering problem is keeping a shared document consistent when multiple people edit independently, including during network interruptions.
 
